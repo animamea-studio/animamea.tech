@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
-s=/var/lib/animamea r=$s/repository.git u=https://github.com/dotpoly/animamea.tech.git
+s=/var/lib/animamea r=$s/repository.git u=https://github.com/animamea-studio/animamea.tech.git
 [ -d "$r" ] || git init --bare --object-format=sha256 "$r"
 git --git-dir="$r" fetch --depth=1 "$u" main
 c=$(git --git-dir="$r" rev-parse FETCH_HEAD)
