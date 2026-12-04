@@ -1,0 +1,8 @@
+[Unit]
+Description=Publish animamea.tech from GitHub main
+After=network-online.target
+[Service]
+Type=oneshot
+User=animamea-deploy
+StateDirectory=animamea
+ExecStart=/usr/local/lib/animamea/update-site.sh
