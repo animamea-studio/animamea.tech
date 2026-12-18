@@ -1,0 +1,5 @@
+# Animamea
+
+Animamea develops innovative, repair-aware parts for physical products in Cartheur's manufacturing-and-realization branch. Its work concerns expressive hardware, touch, light, movement, and small embedded systems. It is research and making work, not a finished product promise.
+
+Constellation context: https://cartheur.com/pages/constellation/
